@@ -1,0 +1,26 @@
+.products {
+	grid-template-columns: repeat(3, 320px);
+	row-gap: 40px;
+	justify-content: space-between;
+	grid-auto-columns: 320px;
+	display: grid;
+}
+
+.product-img-wrapper {
+	width: 100%;
+	height: 300px;
+	overflow: hidden;
+	position: relative;
+}
+
+.product-image {
+	object-fit: cover;
+}
+
+.product-bottom {
+	padding: 20px;
+}
+
+.product-price {
+	font-weight: 600;
+}
